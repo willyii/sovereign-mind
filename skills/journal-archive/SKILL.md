@@ -6,7 +6,7 @@ description: >-
 
 # 推演笔记归档与复盘 (Journal Archive)
 
-所有笔记统一存放在：`/Users/xinlongyi/Documents/SovereignMindNotes/`（以下简称“笔记库”）。
+所有笔记统一存放在：`~/Documents/SovereignMindNotes/`（以下简称“笔记库”）。
 
 ## 玩法一：保存本次推演（当用户说“存下来”、“记一下”）
 
@@ -36,12 +36,12 @@ description: >-
    ## 5. 带走的一条规律
    **一句话总结**：...
    ```
-3. **更新总目录 `INDEX.md`**：在 `/Users/xinlongyi/Documents/SovereignMindNotes/INDEX.md` 的表格里追加一行记录（日期、主题、文件链接、带走的一句话规律）。
+3. **更新总目录 `INDEX.md`**：在 `~/Documents/SovereignMindNotes/INDEX.md` 的表格里追加一行记录（日期、主题、文件链接、带走的一句话规律）。
 4. **确认反馈**：把保存好的文件链接发给用户，并用 1 句话概括这次沉淀下来的核心规律。
 
 ## 玩法二：复盘与总结（当用户说“复盘”、“总结最近的笔记”）
 
-1. 先读取 `/Users/xinlongyi/Documents/SovereignMindNotes/INDEX.md`，再按需要读取最近的几篇笔记文件。
+1. 先读取 `~/Documents/SovereignMindNotes/INDEX.md`，再按需要读取最近的几篇笔记文件。
 2. 用简单直白的话帮用户做一份“思考体检报告”：
    - **练了哪些主题**：梳理最近覆盖的领域和历史时代。
    - **最常踩的思考坑**：点出重复出现的盲区（比如是不是经常低估资金转移速度、或者容易忘了既得利益者的反击）。

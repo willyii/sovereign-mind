@@ -17,13 +17,13 @@
 将本仓库软链接（或克隆）到 `~/.gemini/config/plugins/sovereign-mind`：
 
 ```bash
-ln -s /Users/xinlongyi/Documents/Github/sovereign-mind ~/.gemini/config/plugins/sovereign-mind
+ln -s /path/to/sovereign-mind ~/.gemini/config/plugins/sovereign-mind
 ```
 
 在其他电脑上从 GitHub 安装：
 
 ```bash
-git clone https://github.com/<你的用户名>/sovereign-mind.git ~/.gemini/config/plugins/sovereign-mind
+git clone https://github.com/willyii/sovereign-mind.git ~/.gemini/config/plugins/sovereign-mind
 ```
 
 安装后 Antigravity 会自动发现并加载，你也可以在 Antigravity 的 **Customizations / Plugins** 页面随时开启或关闭。
@@ -35,3 +35,11 @@ git clone https://github.com/<你的用户名>/sovereign-mind.git ~/.gemini/conf
 - *“我对这段历史背景很好奇，能用大白话讲讲当时发生了什么吗？”*
 - *“帮我挑挑这个观点的毛病：[你的观点]。”*
 - *“打开一个交互式推演面板，带我一步步拆解。”*
+
+## 关于本项目
+
+这是一个用于日常逻辑推演与历史对照练习的个人开源项目，欢迎自用、参考或按需修改为适合自己的思考模板。
+
+## License
+
+本项目采用 [MIT License](./LICENSE) 开源。
